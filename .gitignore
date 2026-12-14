@@ -1,1 +1,9 @@
+#Файли для ігнора
+
 token.js
+.env
+
+.vscode/
+
+
+*.log
