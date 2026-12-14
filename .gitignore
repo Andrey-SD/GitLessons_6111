@@ -8,3 +8,5 @@ token.js
 
 *.log
 !warning.log
+
+lastFile.txt
