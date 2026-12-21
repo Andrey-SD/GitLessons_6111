@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUKEY GODDESS SHOT TRICK</title>
+    <style>
+        :root {
+            --bg: #0c0910;
+            --surface: #16111d;
+            --surface-alt: #1f1729;
+            --border: #2f223d;
+            --text: #f3edf7;
+            --muted: #b3a4c2;
+            --accent: #ff4f9a;
+            --accent-soft: #ff8bc0;
+            --danger: #ff4d5a;
+            --danger-bg: rgba(255, 77, 90, 0.1);
+            --info-bg: rgba(255, 79, 154, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        a {
+            color: var(--accent-soft);
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 10px;
+        }
+
+        code, pre {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        }
+
+        code {
+            background: #241930;
+            color: #ffd3e7;
+            padding: 2px 6px;
+            border-radius: 6px;
+            font-size: 0.92em;
+        }
+
+        pre {
+            margin: 12px 0 0;
+            padding: 14px 16px;
+            background: #0e0a14;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            overflow-x: auto;
+            color: #f6e7f7;
+            font-size: 0.9rem;
+        }
+
+        .container {
+            max-width: 1040px;
+            margin: 0 auto;
+            padding: 24px 18px 56px;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .hero-banner {
+            width: 100%;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+        }
+
+        .hero-logo {
+            width: min(460px, 90%);
+            margin: 24px auto 12px;
+        }
+
+        .hero h3 {
+            margin: 8px 0 12px;
+            font-weight: 500;
+            color: var(--accent-soft);
+            font-style: italic;
+        }
+
+        .hero-sub {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px 14px;
+            padding: 12px 16px;
+            margin: 20px 0 24px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            font-size: 0.92rem;
+        }
+
+        .alert {
+            padding: 14px 18px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid var(--accent);
+            background: var(--info-bg);
+        }
+
+        .alert-caution {
+            border-left-color: var(--danger);
+            background: var(--danger-bg);
+        }
+
+        section {
+            margin: 38px 0;
+            padding-top: 12px;
+            border-top: 1px solid var(--border);
+        }
+
+        h2 {
+            margin: 0 0 18px;
+            font-size: 1.5rem;
+            color: var(--text);
+        }
+
+        h3 {
+            margin: 18px 0 10px;
+            font-size: 1.15rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 11px 14px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+
+        th {
+            background: var(--surface-alt);
+            color: var(--accent-soft);
+            font-weight: 600;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .split {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .split-ost {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 24px;
+            align-items: start;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .card-caption {
+            margin-top: 8px;
+            font-size: 0.88rem;
+            color: var(--muted);
+        }
+
+        .opening-card {
+            max-width: 500px;
+            margin: 20px auto 0;
+        }
+
+        .main-shot {
+            margin-bottom: 16px;
+        }
+
+        blockquote {
+            margin: 16px 0;
+            padding: 10px 16px;
+            border-left: 3px solid var(--accent);
+            background: var(--surface);
+            color: var(--accent-soft);
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+        }
+
+        details {
+            margin-top: 16px;
+            padding: 12px 16px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--accent-soft);
+        }
+
+        .bg-banner {
+            margin: 32px 0;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+        }
+
+        .caption {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.86rem;
+            margin-top: 8px;
+        }
+
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.88rem;
+        }
+
+        footer img {
+            width: 240px;
+            margin: 0 auto 14px;
+            border: 1px solid var(--border);
+        }
+
+        @media (max-width: 768px) {
+            .split,
+            .split-ost,
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+
+            .nav {
+                border-radius: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+        <header class="hero">
+            <img class="hero-banner" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/0b2e119f292fa34eb765f05684715f3a8cb5812e/library_hero_2x.jpg" alt="PUKEY GODDESS SHOT TRICK — Hero Banner">
+            <img class="hero-logo" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/46dde62ef4c7f12193b0fbb56d7a5a553ec68ec2/logo_2x.png" alt="PUKEY GODDESS SHOT TRICK Logo">
+            <h3>П'яна рулетка з демоницею, яка кохає тебе настільки, що готова вбити</h3>
+            <p><strong>«Блюй або будь заблюваним. Ставка — твоя душа.»</strong></p>
+            <p class="hero-sub">
+                Офіційна назва у Steam: <strong>Drunken Goddess Reflux</strong> · Оригінал: <strong>PUKEY GODDESS SHOT TRICK</strong> · Локалізація: <strong>酒鬼女神的酒诡</strong>
+            </p>
+        </header>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Параметр</th>
+                    <th>Значення</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Steam AppID</strong></td>
+                    <td><a href="https://store.steampowered.com/app/4150720/">4150720</a></td>
+                </tr>
+                <tr>
+                    <td><strong>Відгуки у Steam</strong></td>
+                    <td><strong>95% Схвальні</strong> (47 206+ рецензій)</td>
+                </tr>
+                <tr>
+                    <td><strong>Продажі</strong></td>
+                    <td><strong>2 000 000+ копій</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Ціна</strong></td>
+                    <td><strong>$4.99</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Платформа</strong></td>
+                    <td>Windows 10/11 · <strong>Steam Deck Verified</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Дата релізу</strong></td>
+                    <td>8 грудня 2026</td>
+                </tr>
+                <tr>
+                    <td><strong>Рушій</strong></td>
+                    <td>Unreal Engine</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <nav class="nav">
+            <a href="#про-гру">Про гру</a>
+            <a href="#трейлери-та-відео">Трейлери та відео</a>
+            <a href="#галерея-скріншотів">Скріншоти</a>
+            <a href="#ігрові-механіки">Механіки</a>
+            <a href="#саундтрек-та-видання">Саундтрек і DLC</a>
+            <a href="#системні-вимоги">Системні вимоги</a>
+            <a href="#команда-розробників">Команда</a>
+            <a href="#офіційні-посилання">Офіційні посилання</a>
+        </nav>
+
+        <div class="alert alert-caution">
+            <strong>Попередження про вміст (18+):</strong> У грі показано персонажів, які п'ють велику кількість пекельного алкоголю, сильно п'яніють і блюють. Присутній контент для дорослих і теми насильства. Цей репозиторій є фанатською сторінкою, а не офіційним ресурсом розробників.
+        </div>
+
+        <section id="про-гру">
+            <h2>Про гру</h2>
+            <div class="split">
+                <div>
+                    <p>
+                        Події розгортаються у пекельному барі <strong>Pandemonium</strong>, де за барною стійкою на тебе чекає <strong>Фамм Суль (FAM / Femme Soule)</strong> — спокуслива, просякнута алкоголем демониця-яндере.
+                    </p>
+                    <p>
+                        Правило одне: <strong>споїти демоницю до втрати пульсу й змусити її викласти все начистоту</strong>, перш ніж вона зробить те саме з тобою. Що більше ти п'єш, то сильніше ламаються правила гри — у хід ідуть п'яні трюки, блеф і відчайдушні психологічні дуелі.
+                    </p>
+                    <blockquote>
+                        «Яка з рожевих склянок безпечна, а яка вб'є? Вона знає, що ти знаєш, що вона знає.»
+                    </blockquote>
+                    <ul>
+                        <li><strong>Жанр:</strong> Психологічний хорор, Рулетка, Рогалик (Roguelite), 2.5D</li>
+                        <li><strong>Режим:</strong> Одиночна гра (<code>Single-player</code>)</li>
+                        <li><strong>Досягнення:</strong> <code>35 досягнень Steam</code> (<em>Pukey</em>, <em>First Toast</em>, <em>Drunken Deception</em>, <em>Water</em> та ін.)</li>
+                        <li><strong>Підтримка контролерів:</strong> Повна (<code>Xbox</code>, <code>DualShock</code>, <code>DualSense</code>, <code>Steam Input</code>)</li>
+                    </ul>
+                </div>
+                <div>
+                    <a href="https://store.steampowered.com/app/4150720/">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/3ca56a2811ea278b3ffd429d8b45bc8ab3933e53/capsule_616x353_2x.jpg" alt="PUKEY GODDESS SHOT TRICK Capsule">
+                    </a>
+                    <p class="caption">Натисніть на обкладинку, щоб перейти на сторінку гри у Steam</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="трейлери-та-відео">
+            <h2>Трейлери та відео</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <a href="https://video.fastly.steamstatic.com/store_trailers/4150720/1539652269/59fe9f57a38fd63d80d4f47badc1ea09efbbe683/1777115959/microtrailer.mp4">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257326375/a44febd6aa95b7a874696745338589e77171405f/movie_600x337.jpg" alt="1st Trailer">
+                    </a>
+                    <div class="card-caption">
+                        <strong>1-й Трейлер (Анонс)</strong><br>
+                        <a href="https://video.fastly.steamstatic.com/store_trailers/4150720/1539652269/59fe9f57a38fd63d80d4f47badc1ea09efbbe683/1777115959/microtrailer.mp4">Завантажити / Дивитись MP4</a> ·
+                        <a href="https://video.fastly.steamstatic.com/store_trailers/4150720/1539652269/59fe9f57a38fd63d80d4f47badc1ea09efbbe683/1777115959/microtrailer.webm">WebM</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <a href="https://video.fastly.steamstatic.com/store_trailers/4150720/1305757145/0509265759baa92af331ef79967d9906872f2fc0/1792757320/microtrailer.mp4">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257475337/bc82cfa57d50a0d54fe89ee970274030befa92dd/movie_600x337.jpg" alt="2nd Trailer">
+                    </a>
+                    <div class="card-caption">
+                        <strong>2-й Трейлер (Highlight)</strong><br>
+                        <a href="https://video.fastly.steamstatic.com/store_trailers/4150720/1305757145/0509265759baa92af331ef79967d9906872f2fc0/1792757320/microtrailer.mp4">Завантажити / Дивитись MP4</a> ·
+                        <a href="https://video.fastly.steamstatic.com/store_trailers/4150720/1305757145/0509265759baa92af331ef79967d9906872f2fc0/1792757320/microtrailer.webm">WebM</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card opening-card">
+                <a href="https://www.youtube.com/watch?v=18kElfuFTco">
+                    <img src="https://i.ytimg.com/vi/18kElfuFTco/sddefault.jpg" alt="Opening Movie YouTube">
+                </a>
+                <div class="card-caption">
+                    <strong>Офіційний опенінг на YouTube — DEMON'S SHOT</strong><br>
+                    Канал <a href="https://www.youtube.com/@AllianceArtsOfficial">Alliance Arts</a> ·
+                    <a href="https://www.youtube.com/watch?v=18kElfuFTco">Відкрити на YouTube</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="галерея-скріншотів">
+            <h2>Галерея скріншотів</h2>
+            <a class="main-shot" style="display:block;" href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/48edaab1d821ef2e8ffc3e233363ceb6b3c04a5d/ss_48edaab1d821ef2e8ffc3e233363ceb6b3c04a5d.jpg">
+                <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/48edaab1d821ef2e8ffc3e233363ceb6b3c04a5d/ss_48edaab1d821ef2e8ffc3e233363ceb6b3c04a5d.jpg" alt="Screenshot Main">
+            </a>
+
+            <div class="grid-2">
+                <a href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/4a7e5afcd338d786241a08a8bfb7ebeabec2ffd4/ss_4a7e5afcd338d786241a08a8bfb7ebeabec2ffd4.jpg">
+                    <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/4a7e5afcd338d786241a08a8bfb7ebeabec2ffd4/ss_4a7e5afcd338d786241a08a8bfb7ebeabec2ffd4.600x338.jpg" alt="Screenshot 1">
+                </a>
+                <a href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/f354b24b2641c24ef45b396f5da6b117ed872d6a/ss_f354b24b2641c24ef45b396f5da6b117ed872d6a.jpg">
+                    <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/f354b24b2641c24ef45b396f5da6b117ed872d6a/ss_f354b24b2641c24ef45b396f5da6b117ed872d6a.600x338.jpg" alt="Screenshot 3">
+                </a>
+                <a href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/e9051c7be3d5b8b7ccdc05518d3e278fc575485f/ss_e9051c7be3d5b8b7ccdc05518d3e278fc575485f.jpg">
+                    <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/e9051c7be3d5b8b7ccdc05518d3e278fc575485f/ss_e9051c7be3d5b8b7ccdc05518d3e278fc575485f.600x338.jpg" alt="Screenshot 4">
+                </a>
+                <a href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/c5f4cd66f44b37b84925581a9d3d5679902416d3/ss_c5f4cd66f44b37b84925581a9d3d5679902416d3.jpg">
+                    <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/c5f4cd66f44b37b84925581a9d3d5679902416d3/ss_c5f4cd66f44b37b84925581a9d3d5679902416d3.600x338.jpg" alt="Screenshot 5">
+                </a>
+                <a href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/41a075ad28ad98358922f03c251ce336aeb5a7dc/ss_41a075ad28ad98358922f03c251ce336aeb5a7dc.jpg">
+                    <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/41a075ad28ad98358922f03c251ce336aeb5a7dc/ss_41a075ad28ad98358922f03c251ce336aeb5a7dc.600x338.jpg" alt="Screenshot 6">
+                </a>
+                <a href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/71646f42503d6d8ca24bcf3f4277533c6dfae8ff/ss_71646f42503d6d8ca24bcf3f4277533c6dfae8ff.jpg">
+                    <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/71646f42503d6d8ca24bcf3f4277533c6dfae8ff/ss_71646f42503d6d8ca24bcf3f4277533c6dfae8ff.600x338.jpg" alt="Screenshot 7">
+                </a>
+            </div>
+
+            <p class="caption">
+                Натисніть на будь-який скріншот, щоб відкрити оригінал у повній якості. Більше робіт гравців — у <a href="https://steamcommunity.com/app/4150720/screenshots/">Steam Community</a>.
+            </p>
+        </section>
+
+        <section id="ігрові-механіки">
+            <h2>Ігрові механіки</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Механіка</th>
+                        <th>Як це працює</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Рулетка на шотах</strong></td>
+                        <td>Перед тобою — шот із водою та смертельно міцне пекельне пійло. Вибирай, пити самому чи передавати чарку Фамм.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>П'яніш і ламай правила</strong></td>
+                        <td>Чим вищий градус у крові, тим божевільнішими стають правила: використовуй брудні барні трюки, щоб вижити.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Господиня-яндере</strong></td>
+                        <td><strong>Фамм Суль</strong> (озвучка: <strong>Nanahira</strong>) реагує на кожен твій крок, блефує й обожнює небезпеку.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Психологічна дуель</strong></td>
+                        <td>Рахунок на межі (<code>FAM 6 : 2 YOU</code>), приховані предмети на столі та напружені раунди на витривалість.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Кілька кінцівок</strong></td>
+                        <td><strong>7+ смаків загибелі</strong> та різні фінали — від повної поразки в барі до щасливої кінцівки з демоницею.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="alert">
+                <strong>Золоте правило виживання в барі Pandemonium:</strong>
+                <pre><code>boolean shouldDrink = fam.isSmiling() &amp;&amp; !table.isFullOfWater();
+if (shouldDrink) {
+    soul.risk();
+}</code></pre>
+            </div>
+
+            <details>
+                <summary>Натисни, щоб почути шепіт Фамм за барною стійкою...</summary>
+                <blockquote>
+                    «Кохана... помремо разом? Помри і залишся зі мною назавжди, добре?»<br>
+                    — <strong>Фамм Суль (Femme Soule)</strong>
+                </blockquote>
+            </details>
+        </section>
+
+        <section id="саундтрек-та-видання">
+            <h2>Саундтрек та видання</h2>
+            <div class="split-ost">
+                <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header_2x.jpg" alt="Header Art">
+                <div>
+                    <h3>Головна тема — <code>DEMON'S SHOT</code></h3>
+                    <ul>
+                        <li><strong>Композиція та аранжування:</strong> <code>Aiobahn +81</code></li>
+                        <li><strong>Вокал та текст:</strong> <code>DEMONDICE</code></li>
+                        <li><strong>Повний саундтрек у Steam:</strong> <a href="https://store.steampowered.com/app/5614660/PUKEY_GODDESS_SHOT_TRICK_SOUNDTRACK/">PUKEY GODDESS SHOT TRICK SOUNDTRACK</a> (<code>$7.99</code>)</li>
+                        <li><strong>Артбук:</strong> <code>PUKEY GODDESS SHOT TRICK - DIGITAL ARTWORKS</code> (<code>$7.99</code>)</li>
+                    </ul>
+
+                    <h3>Комплекти у Steam</h3>
+                    <ul>
+                        <li><strong>SPECIAL DARLING EDITION</strong> (<code>-20%</code> · <code>$16.77</code>) — Гра + Soundtrack + Digital Artworks</li>
+                        <li><strong>Drunken Dealer Reflux</strong> (<code>-27%</code> · <code>$5.83</code>) — Кросовер-бандл із <em>Buckshot Roulette</em></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="локалізація">
+            <h2>Локалізація</h2>
+            <p>Гра підтримує <strong>15 мов</strong> (повне <strong>японське озвучення</strong> + інтерфейс та субтитри):</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Підтримка</th>
+                        <th>Мови</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Повне озвучення + текст</strong></td>
+                        <td><code>日本語 (Japanese)</code></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Інтерфейс та субтитри</strong></td>
+                        <td><code>English</code>, <code>简体中文</code>, <code>繁體中文</code>, <code>한국어</code>, <code>Français</code>, <code>Italiano</code>, <code>Deutsch</code>, <code>Español (España / LatAm)</code>, <code>Português (Brasil)</code>, <code>Polski</code>, <code>Русский</code>, <code>ไทย</code>, <code>Türkçe</code></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="системні-вимоги">
+            <h2>Системні вимоги</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Компонент</th>
+                        <th>Мінімальні вимоги</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ОС</strong></td>
+                        <td>Windows 10 / 11 (64-bit) · <strong>SteamOS / Steam Deck Verified</strong></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Процесор</strong></td>
+                        <td>Intel Core i5-9400 або еквівалент</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Оперативна пам'ять</strong></td>
+                        <td>8 GB RAM</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Відеокарта</strong></td>
+                        <td>NVIDIA GeForce GTX 1050 Ti (4 GB)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Місце на диску</strong></td>
+                        <td>2 GB вільного місця</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="команда-розробників">
+            <h2>Команда розробників</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Роль</th>
+                        <th>Учасник</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>Продюсер / Режисер / Сценарист</strong></td><td><code>WHO YOU (Fuyuki Hayashi)</code></td></tr>
+                    <tr><td><strong>Артдиректор / Дизайнер персонажів / Аніматор</strong></td><td><code>odyk</code></td></tr>
+                    <tr><td><strong>Головна тема та BGM</strong></td><td><code>Aiobahn +81</code></td></tr>
+                    <tr><td><strong>Вокал та лірика (<code>DEMON'S SHOT</code>)</strong></td><td><code>DEMONDICE</code></td></tr>
+                    <tr><td><strong>Провідний геймдизайнер</strong></td><td><code>Masatoshi Tokuoka</code></td></tr>
+                    <tr><td><strong>Програмісти</strong></td><td><code>oyatsu</code>, <code>okazu</code></td></tr>
+                    <tr><td><strong>Вставні ілюстрації (Insert Illustration)</strong></td><td><code>Hajime Ueda</code></td></tr>
+                    <tr><td><strong>Фони, дизайн пляшок і карт</strong></td><td><code>amebiyori</code></td></tr>
+                    <tr><td><strong>3D-оточення</strong></td><td><code>tiri</code>, <code>temi</code></td></tr>
+                    <tr><td><strong>GUI-дизайн</strong></td><td><code>Kaoru Ito</code></td></tr>
+                    <tr><td><strong>Дизайн логотипа</strong></td><td><code>Hiroto Sugawara (femt)</code></td></tr>
+                    <tr><td><strong>Озвучення Фамм Суль</strong></td><td><code>Nanahira</code></td></tr>
+                    <tr><td><strong>Видавець</strong></td><td><code>Alliance Arts</code></td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <img class="bg-banner" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/26c47eaf07ba6e9b51fd7f0065a17a3617ada8c8/page_bg_raw.jpg" alt="Pandemonium Background">
+
+        <section id="офіційні-посилання">
+            <h2>Офіційні посилання</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ресурс</th>
+                        <th>Опис</th>
+                        <th>Посилання</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Steam Store</strong></td>
+                        <td>Сторінка гри, DLC та комплекти</td>
+                        <td><a href="https://store.steampowered.com/app/4150720/">store.steampowered.com/app/4150720</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>SteamDB</strong></td>
+                        <td>Онлайн, асети, патчі та історія цін</td>
+                        <td><a href="https://steamdb.info/app/4150720/">steamdb.info/app/4150720</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Steam Community</strong></td>
+                        <td>Скріншоти, посібники та обговорення</td>
+                        <td><a href="https://steamcommunity.com/app/4150720">steamcommunity.com/app/4150720</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>YouTube (Alliance Arts)</strong></td>
+                        <td>Офіційні трейлери та опенінг</td>
+                        <td><a href="https://www.youtube.com/@AllianceArtsOfficial">youtube.com/@AllianceArtsOfficial</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Discord</strong></td>
+                        <td>Офіційний сервер спільноти</td>
+                        <td><a href="https://discord.gg/BNe3Mutbam">discord.gg/BNe3Mutbam</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>X (@pukeygoddess)</strong></td>
+                        <td>Новини розробників та анонси</td>
+                        <td><a href="https://x.com/pukeygoddess">x.com/pukeygoddess</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <footer>
+            <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/2115f81764d926edd8bf36ad837495c2adce1f10/library_capsule_2x.jpg" alt="Drunken Goddess Reflux Poster">
+            <p>Pandemonium Bar · Drunken Goddess Reflux · Фан-сторінка</p>
+        </footer>
+    </main>
+</body>
+
+</html>
